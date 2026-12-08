@@ -1,0 +1,13 @@
+{
+  "id": "oleksii-dukhovenko.drawings",
+  "name": "Drawings",
+  "author": "oleksii-dukhovenko",
+  "version": "1.0.0",
+  "type": "collection",
+  "description": "Excalidraw drawings inside Thymer, with their pictures shown in any note that links them.",
+  "homepage": "https://github.com/oleksii-dukhovenko/thymer-drawings",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  }
+}

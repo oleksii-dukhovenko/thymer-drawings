@@ -1,0 +1,56 @@
+{
+  "ver": 1,
+  "name": "Drawings",
+  "icon": "ti-pencil",
+  "color": null,
+  "home": false,
+  "page_field_ids": ["preview"],
+  "item_name": "Drawing",
+  "description": "Excalidraw drawings",
+  "show_sidebar_items": true,
+  "show_cmdpal_items": true,
+  "property_sets": [],
+  "property_set_default": "filled",
+  "property_pinned": [],
+  "fields": [
+    { "icon": "ti-abc", "id": "title", "label": "Title", "many": false, "read_only": false, "active": true, "type": "text" },
+    { "icon": "ti-clock-edit", "id": "updated_at", "label": "Modified", "many": false, "read_only": true, "active": true, "type": "datetime" },
+    { "icon": "ti-clock-plus", "id": "created_at", "label": "Created", "many": false, "read_only": true, "active": true, "type": "datetime" },
+    { "icon": "ti-photo", "id": "banner", "label": "Banner", "many": false, "read_only": false, "active": true, "type": "banner" },
+    { "icon": "ti-align-left", "id": "icon", "label": "Icon", "many": false, "read_only": false, "active": true, "type": "text" },
+    { "icon": "ti-photo", "id": "preview", "label": "Preview", "many": false, "read_only": false, "active": true, "type": "image" },
+    { "icon": "ti-file-code", "id": "scene", "label": "Excalidraw file", "many": false, "read_only": false, "active": true, "type": "file" }
+  ],
+  "sidebar_record_sort_dir": "desc",
+  "sidebar_record_sort_field_id": "updated_at",
+  "managed": { "fields": false, "views": false, "sidebar": false },
+  "custom": {},
+  "views": [
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "icon": "ti-layout-grid",
+      "label": "Gallery",
+      "description": "",
+      "read_only": false,
+      "shown": true,
+      "field_ids": ["title", "preview"],
+      "sort_dir": "desc",
+      "sort_field_id": "updated_at",
+      "group_by_field_id": null
+    },
+    {
+      "id": "table",
+      "type": "table",
+      "icon": "ti-table",
+      "label": "All drawings",
+      "description": "",
+      "read_only": false,
+      "shown": true,
+      "field_ids": ["title", "updated_at"],
+      "sort_dir": "desc",
+      "sort_field_id": "updated_at",
+      "group_by_field_id": null
+    }
+  ]
+}
